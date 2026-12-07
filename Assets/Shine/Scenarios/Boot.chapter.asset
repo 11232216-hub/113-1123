@@ -57,6 +57,14 @@ MonoBehaviour:
       - .5
       - 
       - "\u8F9B\u514B\u83B1_\u9ED8\u8A8D.png"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/\u8F9B\u514B\u83B1_\u9ED8\u8A8D"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -76,9 +84,25 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 3
+      debugIndex: 3
+      strings:
+      - "\u8F9B\u514B\u83B1-\u60B2"
+      - "\u8F9B\u514B\u840A"
+      - "\u60B2"
+      - 
+      - 
+      - 
+      - 
+      - .5
+      - 
+      - "\u8F9B\u514B\u83B1-\u60B2.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/Shine/Scenarios/Shine.xls:Character
     type: 1
-    textLength: 209
+    textLength: 240
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 6b088b7581bd952498fca6eb312ecc4a, type: 3}
   - rows:
@@ -134,9 +158,24 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 3
+      debugIndex: 3
+      strings:
+      - Event01
+      - Sprite
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Event/\u9970\u54C11"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/Shine/Scenarios/Shine.xls:Texture
     type: 1
-    textLength: 132
+    textLength: 154
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 6b088b7581bd952498fca6eb312ecc4a, type: 3}
   - rows:
@@ -379,9 +418,19 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - BGM2
+      - BGM2
+      - Bgm
+      - BGM2.mp3
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/Shine/Scenarios/Shine.xls:Sound
     type: 1
-    textLength: 37
+    textLength: 56
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 6b088b7581bd952498fca6eb312ecc4a, type: 3}
   - rows:
