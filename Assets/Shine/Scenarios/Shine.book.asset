@@ -66,7 +66,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "\u672C\u904A\u6232\u6C92\u6709\u4F7F\u7528\u89D2\u8272\u8A9E\u97F3\u529F\u80FD\uFF08\u8003\u616E\u4E86\u5F88\u4E45\u5C0D\u89D2\u8272\u8A9E\u97F3\u6709\u57F7\u5FF5><\uFF09"
+      - "\uFF08\u5F85\u6539\u8A9E\u97F3\uFF09\u6B64\u904A\u6232\u70BA\u4E8C\u5275\uFF0C\u5167\u5BB9\u70BA\u5176\u4ED6\u4F5C\u54C1NPCx\u81EA\u5DF1OC\u7684\u6545\u4E8B\u5275\u4F5C"
       - 
       - "\u6CE8\u610F\u4E8B\u98051"
       isEmpty: 0
@@ -130,7 +130,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "\uFF08\u8A18\u5F97\u6539\u524D\u9762\u6CE8\u610F\u4E8B\u9805\u80CC\u666F\u5F8C\u9762\u958B\u59CB\u90E8\u5206\u8F49\u9ED1\uFF09"
+      - "\uFF08\u5099\u5FD8 \u8A18\u5F97\u6539\u524D\u9762\u6CE8\u610F\u4E8B\u9805\u80CC\u666F\u5F8C\u9762\u958B\u59CB\u90E8\u5206\u8F49\u9ED1\uFF09"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -339,7 +339,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "\u90A3\u3001\u90A3\u679C\u7136\u9084\u662F\u5E36\u4E0A\u5427\u2026\u2026"
+      - "\u90A3\u3001\u90A3\u679C\u7136\u9084\u662F<size=+8>\u5E36\u4E0A\u5427\u2026\u2026</size>"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -406,7 +406,72 @@ MonoBehaviour:
     - rowIndex: 33
       debugIndex: 41
       strings:
+      - BgEvent
+      - CG01
       - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 34
+      debugIndex: 42
+      strings:
+      - WaitInput
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 35
+      debugIndex: 43
+      strings:
+      - SpriteOff
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 36
+      debugIndex: 45
+      strings:
+      - Bg
+      - "\u6BBF\u524D"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 37
+      debugIndex: 46
+      strings:
+      - FadeOut
+      - '#CE0000'
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 38
+      debugIndex: 47
+      strings:
+      - FadeIn
+      - white
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 39
+      debugIndex: 48
+      strings:
+      - Shake
+      - Camera
+      - time=0.5 x=30 y=30
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 40
+      debugIndex: 49
+      strings:
+      - Character
       - "\u8F9B\u514B\u83B1_\u9ED8\u8A8D"
       - 
       - "\u53F3\u908A"
@@ -418,15 +483,15 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 34
-      debugIndex: 44
+    - rowIndex: 41
+      debugIndex: 54
       strings:
       - StopBgm
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 35
-      debugIndex: 45
+    - rowIndex: 42
+      debugIndex: 55
       strings:
       - EndScenario
       isEmpty: 0
@@ -434,7 +499,7 @@ MonoBehaviour:
       debugInfo: 
     name: Assets/Shine/Scenarios/Shine.xls:Start
     type: 1
-    textLength: 592
+    textLength: 710
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 6b088b7581bd952498fca6eb312ecc4a, type: 3}
     entityIndexTbl: 
@@ -597,9 +662,24 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 4
+      debugIndex: 4
+      strings:
+      - CG01
+      - Event
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - CG
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/Shine/Scenarios/Shine.xls:Texture
     type: 1
-    textLength: 154
+    textLength: 165
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 6b088b7581bd952498fca6eb312ecc4a, type: 3}
   - rows:
@@ -1014,7 +1094,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "\u672C\u904A\u6232\u6C92\u6709\u4F7F\u7528\u89D2\u8272\u8A9E\u97F3\u529F\u80FD\uFF08\u8003\u616E\u4E86\u5F88\u4E45\u5C0D\u89D2\u8272\u8A9E\u97F3\u6709\u57F7\u5FF5><\uFF09"
+      - "\uFF08\u5F85\u6539\u8A9E\u97F3\uFF09\u6B64\u904A\u6232\u70BA\u4E8C\u5275\uFF0C\u5167\u5BB9\u70BA\u5176\u4ED6\u4F5C\u54C1NPCx\u81EA\u5DF1OC\u7684\u6545\u4E8B\u5275\u4F5C"
       - 
       - "\u6CE8\u610F\u4E8B\u98051"
       isEmpty: 0
@@ -1096,7 +1176,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "\uFF08\u8A18\u5F97\u6539\u524D\u9762\u6CE8\u610F\u4E8B\u9805\u80CC\u666F\u5F8C\u9762\u958B\u59CB\u90E8\u5206\u8F49\u9ED1\uFF09"
+      - "\uFF08\u5099\u5FD8 \u8A18\u5F97\u6539\u524D\u9762\u6CE8\u610F\u4E8B\u9805\u80CC\u666F\u5F8C\u9762\u958B\u59CB\u90E8\u5206\u8F49\u9ED1\uFF09"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -1335,7 +1415,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "\u90A3\u3001\u90A3\u679C\u7136\u9084\u662F\u5E36\u4E0A\u5427\u2026\u2026"
+      - "\u90A3\u3001\u90A3\u679C\u7136\u9084\u662F<size=+8>\u5E36\u4E0A\u5427\u2026\u2026</size>"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -1402,7 +1482,78 @@ MonoBehaviour:
     - rowIndex: 41
       debugIndex: 41
       strings:
+      - BgEvent
+      - CG01
       - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 42
+      debugIndex: 42
+      strings:
+      - WaitInput
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 43
+      debugIndex: 43
+      strings:
+      - SpriteOff
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 44
+      debugIndex: 44
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 45
+      debugIndex: 45
+      strings:
+      - Bg
+      - "\u6BBF\u524D"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 46
+      debugIndex: 46
+      strings:
+      - FadeOut
+      - '#CE0000'
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 47
+      debugIndex: 47
+      strings:
+      - FadeIn
+      - white
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 48
+      debugIndex: 48
+      strings:
+      - Shake
+      - Camera
+      - time=0.5 x=30 y=30
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 49
+      debugIndex: 49
+      strings:
+      - Character
       - "\u8F9B\u514B\u83B1_\u9ED8\u8A8D"
       - 
       - "\u53F3\u908A"
@@ -1414,27 +1565,39 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 42
-      debugIndex: 42
+    - rowIndex: 50
+      debugIndex: 50
       strings: []
       isEmpty: 1
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 43
-      debugIndex: 43
+    - rowIndex: 51
+      debugIndex: 51
       strings: []
       isEmpty: 1
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 44
-      debugIndex: 44
+    - rowIndex: 52
+      debugIndex: 52
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 53
+      debugIndex: 53
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 54
+      debugIndex: 54
       strings:
       - StopBgm
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 45
-      debugIndex: 45
+    - rowIndex: 55
+      debugIndex: 55
       strings:
       - EndScenario
       isEmpty: 0
@@ -1442,6 +1605,6 @@ MonoBehaviour:
       debugInfo: 
     name: Assets/Shine/Scenarios/Shine.xls:Start
     type: 1
-    textLength: 592
+    textLength: 710
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 6b088b7581bd952498fca6eb312ecc4a, type: 3}
